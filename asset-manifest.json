@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/React-HW1-Components/static/css/main.c70f0f6f.css",
+    "main.js": "/React-HW1-Components/static/js/main.dc20bf0c.js",
+    "index.html": "/React-HW1-Components/index.html",
+    "main.c70f0f6f.css.map": "/React-HW1-Components/static/css/main.c70f0f6f.css.map",
+    "main.dc20bf0c.js.map": "/React-HW1-Components/static/js/main.dc20bf0c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c70f0f6f.css",
+    "static/js/main.dc20bf0c.js"
+  ]
+}
